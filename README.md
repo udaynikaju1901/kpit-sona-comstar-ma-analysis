@@ -98,6 +98,12 @@ I independently handled the complete analytical execution of this group project,
 - Financial valuation and synergy model (Excel)
 - Supporting presentation (if applicable)
 
+### Synergy Value vs Transaction Premium
+
+![Synergy Value vs Transaction Premium](synergy-vs-premium.png)
+
+**Key Insight:** Estimated synergies of ₹711 crore cover approximately 98.75% of the ₹720 crore transaction premium.
+
 ## 9. Disclaimer
 
 This project was undertaken for academic purposes. The valuation estimates, assumptions and transaction recommendations are based on the information and methodology used during the project and should not be interpreted as an actual corporate transaction announcement or investment recommendation.
